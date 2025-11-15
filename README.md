@@ -15,7 +15,7 @@ Smart parking space counter project. This project automatically detects parking 
 
 Project demonstration video:
 
-https://github.com/user-attachments/assets/video-demo
+[https://github.com/user-attachments/assets/video-demo](https://github.com/talha-eren/SmartParkingCounter/blob/main/video.mp4)
 
 *(Note: Update the link above after uploading the video file to GitHub)*
 
